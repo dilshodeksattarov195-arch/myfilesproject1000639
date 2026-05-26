@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "paymenteave",
+        "uuid": 5214240,
+        "checksum": "yphye"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": false,
+        "mode": "production"
+    }
+}
